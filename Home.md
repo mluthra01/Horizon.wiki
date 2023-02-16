@@ -1,5 +1,7 @@
+### Welcome to Horizon Wiki
+
 # Horizon Design Documents
- [Horizon Live]() (to be added soon)
+ [Horizon Live]() (to be added sooner than you think)
 
 + [MVP List](MVP-List)
 + [Database Schema](Database-Schema)
