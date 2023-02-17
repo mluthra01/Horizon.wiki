@@ -36,7 +36,4 @@ Horizon, an Amazon clone, is an e-commerce website which will allow users to sig
 
 ### 7. Production README ( 0.5 days)
   + Add a well articulated overview of the project
-### Bonus
-if time allows
-   + categories
-   + lists
+
