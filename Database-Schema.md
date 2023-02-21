@@ -13,7 +13,7 @@
 + index on ` email, unique: true`
 + index on `session_token, unique: true`
 + `has_many reviews`
-+ `has_one cart`
++ `has_many cart_items`
 
 # `products`
 
@@ -61,7 +61,7 @@
 + index on `user_id`
 + index on  `product_id`
 
-# `cart`
+# `cart_items`
 
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
