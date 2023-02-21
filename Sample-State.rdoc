@@ -1,0 +1,107 @@
+{
+  entities:{
+    users:{
+      1:{
+        id: 1,
+        email: 'deepakbabbar@gmail.com',
+        name: 'Deepak Babbar'
+      },
+      2:{
+        id: 2,
+        email: 'ravikumar@gmail.com',
+        name: 'Ravi Kumar'
+      },
+      3:{
+        id: 3,
+        email: 'apmjewellers@gmail.com',
+        name: 'Abhishek Luthra'
+      }
+   },
+   products:{
+      1:{
+        id: 1,
+        name: 'just egg',
+        description: 'vegan egg made of moong lentils',
+        categoryId: 2,
+        price: 3.99
+      },
+      2:{
+        id: 2,
+        name: 'Bose bluetooth speakers',
+        description: 'Wireless Water-Resistant Speaker with 360° Sound, Silver',
+        categoryId: 2,
+        price: 249.99
+      },
+      3:{
+        id: 3,
+        name: "Apple iPhone 14",
+        description: 'the next generation of Apple Smartphone',
+        categoryId: 3,
+        price: 999.99
+      }
+   },
+   categories:{
+      1:{
+       id: 2
+       name: groceries
+      }
+      2:{
+      id: 3
+      name: electronics
+      }
+   }
+   reviews:{
+      1: {
+        id: 1,
+        userId: 3,
+        productId: 1,
+        body: 'taste very good, just like real egg',
+        rating: 5
+      },
+      2: {
+        id: 2,
+        userId: 2,
+        productId: 2,
+        body: 'not worth the price, better products available at similar range',
+        rating: 1
+      },
+      3: {
+        id: 3,
+        userId: 1,
+        productId: 3,
+        body: 'best iPhone ever',
+        rating: 4
+      }
+   },
+   carts_items:{
+      1: {
+        id: 1,
+        userId: 3,
+        productId: 1,
+        quantity: 13
+      },
+      2: {
+        id: 2,
+        userId: 2,
+        productId: 3,
+        quantity: 2
+      },
+      3: {
+        id: 3,
+        userId: 1,
+        productId: 2,
+        quantity: 4
+      }
+   }
+  },
+  ui: {
+    loading: true/false,
+  },
+  errors: {
+    login: ["Incorrect Login Credentials"],
+    reviewForm: ["Cannot leave an empty review. Please add text to body."],
+  },
+  session: { 
+    currentUserId: 2
+  }
+}
