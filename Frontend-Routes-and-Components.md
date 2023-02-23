@@ -1,8 +1,8 @@
 + ```/```
      + ``` Splash ```
-+ ```/Sign In```
++ ```/SignIn```
      + ```SessionForm```
-+ ```/Sign Up```
++ ```/SignUp```
      + ```SessionForm```
 + ```/products```
      + ```ProductIndex```
