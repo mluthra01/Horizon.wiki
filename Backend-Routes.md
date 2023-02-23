@@ -24,7 +24,7 @@
 + ```DELETE``` api/reviews/:id - Delete a Review
 
 ```Cart_items```
-+ ```GET /api/cart/:user_id```- Returns users Cart
-+ ```POST /api/cart```- Adds new item to cart
-+ ```PATCH /api/cart``` - Update item(s) in Cart
-+ ```DELETE /api/cart/``` - Delete item(s) in Cart
++ ```GET /api/cart_items/```- Returns current_users Cart
++ ```POST /api/cart_items```- Adds new item to cart
++ ```PATCH /api/cart_items/:id``` - Update item(s) in Cart
++ ```DELETE /api/cart_items/:id``` - Delete item(s) in Cart
