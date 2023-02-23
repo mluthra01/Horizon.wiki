@@ -21,7 +21,7 @@
 ```Reviews```
 + ```POST /api/reviews```- Create a Review
 + ```PATCH /api/reviews/:id``` - Update a Review
-+ ```DELETE``` api/reviews/:id - Delete a Review
++ ```DELETE api/reviews/:id``` - Delete a Review
 
 ```Cart_items```
 + ```GET /api/cart_items/```- Returns current_users Cart
