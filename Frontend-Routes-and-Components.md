@@ -9,9 +9,9 @@
           + ```ProductIndexItem```
 + ```/products/:productId```
      + ```ProductShow```
+          + ```ProductReviewIndex```
 + ```/products/:productId/reviews```
-     + ```ProductReviewIndex```
-          + ```ProductReviewItem```
+     + ```ProductReviewItem```
 + ```/categories```
      + ```CategoryIndex```
 + ```/reviews/new```
